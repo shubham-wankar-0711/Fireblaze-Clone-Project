@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)http://127.0.0.1:5500/Projects/09-To-Do-List-Project/index.html -->
+<html lang="en" class="hydrated"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <style data-styles="">ion-icon{visibility:hidden}.hydrated{visibility:inherit}</style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO-Application</title>
+
+    <!-- External CDN's -->
+    <script type="module" src="./TO-DO-Application_files/ionicons.esm.js.download"></script>
+    <script nomodule="" src="./TO-DO-Application_files/ionicons.js.download"></script>
+    <!--  -->
+
+    <script src="./TO-DO-Application_files/script.js.download" defer=""></script>
+
+    <link rel="stylesheet" href="./TO-DO-Application_files/style.css">
+  </head>
+  <body cz-shortcut-listen="true">
+    <div>
+      <main class="container">
+        <div class="header">
+          <div class="text-box">
+            <h2 class="title">Task Done</h2>
+            <h2 class="para">Keep it up!</h2>
+            <progress></progress>
+          </div>
+
+          <div class="number-box">4/4</div>
+        </div>
+
+        <div class="inputEl">
+          <input type="text" id="inputText" placeholder="Write your task">
+          <div class="add-btn"><ion-icon name="add-outline" role="img" class="md hydrated"><template shadowrootmode="open"><div class="icon-inner"><svg xmlns="http://www.w3.org/2000/svg" class="ionicon s-ion-icon" viewBox="0 0 512 512"><path stroke-linecap="round" stroke-linejoin="round" d="M256 112v288M400 256H112" class="ionicon-fill-none ionicon-stroke-width"></path></svg></div></template></ion-icon></div>
+        </div>
+
+        <template class="task-template"></template>
+      
+          <ul class="task-box">
+            <li class="task">
+              <div class="task-text">
+                <input type="checkbox" class="check">
+                <h2 class="check-text">Reading</h2>
+              </div>
+
+              <div class="task-btn">
+                <h1 class="delete-btn">
+                  <ion-icon name="trash-sharp" role="img" class="md hydrated"><template shadowrootmode="open"><div class="icon-inner"><svg xmlns="http://www.w3.org/2000/svg" class="ionicon s-ion-icon" viewBox="0 0 512 512"><path d="M296 64h-80a7.91 7.91 0 00-8 8v24h96V72a7.91 7.91 0 00-8-8z" class="ionicon-fill-none"></path><path d="M292 64h-72a4 4 0 00-4 4v28h80V68a4 4 0 00-4-4z" class="ionicon-fill-none"></path><path d="M447.55 96H336V48a16 16 0 00-16-16H192a16 16 0 00-16 16v48H64.45L64 136h33l20.09 314A32 32 0 00149 480h214a32 32 0 0031.93-29.95L415 136h33zM176 416l-9-256h33l9 256zm96 0h-32V160h32zm24-320h-80V68a4 4 0 014-4h72a4 4 0 014 4zm40 320h-33l9-256h33z"></path></svg></div></template></ion-icon>
+                </h1>
+              </div>
+            </li>
+          </ul>
+        
+          <ul class="task-box">
+            <li class="task">
+              <div class="task-text">
+                <input type="checkbox" class="check">
+                <h2 class="check-text">Exercise</h2>
+              </div>
+
+              <div class="task-btn">
+                <h1 class="delete-btn">
+                  <ion-icon name="trash-sharp" role="img" class="md hydrated"><template shadowrootmode="open"><div class="icon-inner"><svg xmlns="http://www.w3.org/2000/svg" class="ionicon s-ion-icon" viewBox="0 0 512 512"><path d="M296 64h-80a7.91 7.91 0 00-8 8v24h96V72a7.91 7.91 0 00-8-8z" class="ionicon-fill-none"></path><path d="M292 64h-72a4 4 0 00-4 4v28h80V68a4 4 0 00-4-4z" class="ionicon-fill-none"></path><path d="M447.55 96H336V48a16 16 0 00-16-16H192a16 16 0 00-16 16v48H64.45L64 136h33l20.09 314A32 32 0 00149 480h214a32 32 0 0031.93-29.95L415 136h33zM176 416l-9-256h33l9 256zm96 0h-32V160h32zm24-320h-80V68a4 4 0 014-4h72a4 4 0 014 4zm40 320h-33l9-256h33z"></path></svg></div></template></ion-icon>
+                </h1>
+              </div>
+            </li>
+          </ul>
+        
+          <ul class="task-box">
+            <li class="task">
+              <div class="task-text">
+                <input type="checkbox" class="check">
+                <h2 class="check-text">shubham</h2>
+              </div>
+
+              <div class="task-btn">
+                <h1 class="delete-btn">
+                  <ion-icon name="trash-sharp" role="img" class="md hydrated"><template shadowrootmode="open"><div class="icon-inner"><svg xmlns="http://www.w3.org/2000/svg" class="ionicon s-ion-icon" viewBox="0 0 512 512"><path d="M296 64h-80a7.91 7.91 0 00-8 8v24h96V72a7.91 7.91 0 00-8-8z" class="ionicon-fill-none"></path><path d="M292 64h-72a4 4 0 00-4 4v28h80V68a4 4 0 00-4-4z" class="ionicon-fill-none"></path><path d="M447.55 96H336V48a16 16 0 00-16-16H192a16 16 0 00-16 16v48H64.45L64 136h33l20.09 314A32 32 0 00149 480h214a32 32 0 0031.93-29.95L415 136h33zM176 416l-9-256h33l9 256zm96 0h-32V160h32zm24-320h-80V68a4 4 0 014-4h72a4 4 0 014 4zm40 320h-33l9-256h33z"></path></svg></div></template></ion-icon>
+                </h1>
+              </div>
+            </li>
+          </ul>
+        
+          <ul class="task-box">
+            <li class="task">
+              <div class="task-text">
+                <input type="checkbox" class="check">
+                <h2 class="check-text"></h2>
+              </div>
+
+              <div class="task-btn">
+                <h1 class="delete-btn">
+                  <ion-icon name="trash-sharp" role="img" class="md hydrated"><template shadowrootmode="open"><div class="icon-inner"><svg xmlns="http://www.w3.org/2000/svg" class="ionicon s-ion-icon" viewBox="0 0 512 512"><path d="M296 64h-80a7.91 7.91 0 00-8 8v24h96V72a7.91 7.91 0 00-8-8z" class="ionicon-fill-none"></path><path d="M292 64h-72a4 4 0 00-4 4v28h80V68a4 4 0 00-4-4z" class="ionicon-fill-none"></path><path d="M447.55 96H336V48a16 16 0 00-16-16H192a16 16 0 00-16 16v48H64.45L64 136h33l20.09 314A32 32 0 00149 480h214a32 32 0 0031.93-29.95L415 136h33zM176 416l-9-256h33l9 256zm96 0h-32V160h32zm24-320h-80V68a4 4 0 014-4h72a4 4 0 014 4zm40 320h-33l9-256h33z"></path></svg></div></template></ion-icon>
+                </h1>
+              </div>
+            </li>
+          </ul>
+        </main>
+    </div>
+  <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>

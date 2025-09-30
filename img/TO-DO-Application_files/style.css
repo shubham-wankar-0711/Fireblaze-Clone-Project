@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin: 0 auto;
+  background-color: #020431;
+}
+
+.container {
+  width: 40rem;
+  margin: 10rem auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+
+  border: 2px solid #848bff;
+  padding: 2.4rem;
+  border-radius: 3rem;
+  margin-bottom: 3.6rem;
+}
+
+.title {
+  font-size: 2.4rem;
+  color: aliceblue;
+}
+
+.para {
+  font-size: 1.2rem;
+  margin-bottom: 2.4rem;
+  color: aliceblue;
+}
+
+.number-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #848bff;
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50rem;
+
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: aliceblue;
+}
+
+.inputEl {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 3rem;
+}
+
+#inputText {
+  padding: 1rem;
+  width: 35rem;
+  border: 2px solid #494e81;
+  border-radius: 0.5rem;
+  background-color: #171c49;
+  color: #fff;
+  font-size: 1.6rem;
+}
+
+.add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.6rem;
+  height: 3.6rem;
+  color: aliceblue;
+
+  background-color: #848bff;
+  font-size: 2.4rem;
+  font-weight: 900;
+  border-radius: 50rem;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #171c49;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.task-text {
+  display: flex;
+  gap: 1rem;
+  color: aliceblue;
+}
+
+#check {
+  width: 1.5rem;
+}
+
+.check-text {
+  font-size: 1.4rem;
+  /* text-decoration: line-through;
+  color: cyan; */
+}
+
+.task-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.4rem;
+}
+
+.delete-btn {
+  color: red;
+}

@@ -1,0 +1,79 @@
+const container = document.querySelector(".container");
+const userInput = document.querySelector("#inputText");
+const addBtn = document.querySelector(".add-btn");
+const taskTemplate = document.querySelector(".task-template");
+const taskNo = document.querySelector(".number-box");
+
+let complete = 1;
+
+const displayTask = (ID) => {
+  const taskBody = document.importNode(taskTemplate.content, true);
+  taskBody.querySelector(".check-text").textContent = userInput.value;
+
+  const delBtn = taskBody.querySelector(".task-box");
+
+  const delBtnHandler = (event) => {
+    if (event.target.closest("h1")) {
+      event.target.closest("li").remove();
+      localStorage.removeItem(ID);
+      taskNo.textContent = `${complete++}/${localStorage.length}`;
+    }
+  };
+  delBtn.addEventListener("click", delBtnHandler);
+
+  container.append(taskBody);
+
+  taskNo.textContent = `${complete++}/${localStorage.length}`;
+};
+
+const getTask = () => {
+  for (const key in localStorage) {
+    if (Object.prototype.hasOwnProperty.call(localStorage, key)) {
+      const element = localStorage[key];
+      const taskBody = document.importNode(taskTemplate.content, true);
+      taskBody.querySelector(".check-text").textContent = element;
+
+      const delBtn = taskBody.querySelector(".task-box");
+
+      const delBtnHandler = (event) => {
+        if (event.target.closest("h1")) {
+          event.target.closest("li").remove();
+          localStorage.removeItem(key);
+          taskNo.textContent = `${complete++}/${localStorage.length}`;
+        }
+      };
+      delBtn.addEventListener("click", delBtnHandler);
+
+      container.append(taskBody);
+
+      taskNo.textContent = `${complete++}/${localStorage.length}`;
+    }
+  }
+};
+
+const addBtnHandler = () => {
+  taskID = Math.random().toFixed(6) * 1000000;
+
+  localStorage.setItem(`${taskID}`, userInput.value);
+  displayTask(taskID);
+  userInput.value = "";
+};
+
+getTask();
+
+const isChecked = document.querySelectorAll(".check");
+
+addBtn.addEventListener("click", addBtnHandler);
+
+const checkHandler = (event) => {
+  if (event.target.checked) {
+    taskNo.textContent = `${complete++}/${localStorage.length}`;
+  }
+  if (!event.target.checked) {
+    taskNo.textContent = `${complete--}/${localStorage.length}`;
+  }
+};
+
+isChecked.forEach((element) => {
+  isChecked[0].addEventListener("change", checkHandler);
+});

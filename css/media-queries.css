@@ -1,0 +1,33 @@
+@media (max-width: 1300px) {
+  html {
+    font-size: 52.25%;
+  }
+}
+
+@media (max-width: 1040px) {
+  html {
+    font-size: 44%;
+  }
+}
+
+@media (max-width: 904px) {
+  html {
+    font-size: 43%;
+  }
+}
+
+@media (max-width: 900px) {
+  .carts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cart:nth-child(2) .cart-heading-main {
+    margin-bottom: 6.7rem;
+  }
+}
+
+@media (max-width: 904px) {
+  html {
+    font-size: 36%;
+  }
+}
